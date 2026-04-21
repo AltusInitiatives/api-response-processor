@@ -22,6 +22,7 @@ def clean_emails(records):
         record["email"] = record["email"].lower()
     return records
 
+# Standardizing all phone numbers to one format prevents any value errors.
 def clean_phones(records):
     """Standardize all phone numbers to XXX-XXX-XXXX format."""
     for record in records:
