@@ -2,6 +2,7 @@ import json
 import re
 import pandas as pd
 
+# Opens the designated file, loads the list of records into a variable with json.load, then returns the list in python format.
 def load_data(filepath):
     """Load JSON file and return the list of records."""
     with open(filepath, 'r') as inFile:
