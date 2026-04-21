@@ -1,0 +1,27 @@
+id,name,email,phone,company,industry,revenue
+1,Alice Johnson,alice.johnson@techcorp.com,626-555-0101,TechCorp,Tech,1200000
+2,Bob Martinez,bob.martinez@fingroup.com,626-555-0102,FinGroup,Finance,850000
+5,Eva Chen,eva.chen@marketpro.com,626-555-0105,MarketPro,Marketing,670000
+7,Grace Kim,grace.kim@fingroup.com,626-555-0107,FinGroup,Finance,1100000
+9,Iris Wilson,iris.wilson@legaledge.com,626-555-0109,LegalEdge,Legal,540000
+11,Karen Anderson,karen.anderson@techcorp.com,626-555-0111,TechCorp,Tech,960000
+13,Mia Jackson,mia.jackson@healthplus.com,626-555-0113,HealthPlus,Healthcare,1350000
+15,Olivia Martin,olivia.martin@marketpro.com,626-555-0115,MarketPro,Marketing,880000
+16,Paul Garcia,paul.garcia@techcorp.com,626-555-0116,TechCorp,Tech,720000
+20,Tina Walker,tina.walker@marketpro.com,626-555-0120,MarketPro,Marketing,1050000
+21,Umar Hall,umar.hall@techcorp.com,626-555-0121,TechCorp,Tech,580000
+22,Vera Allen,vera.allen@fingroup.com,626-555-0122,FinGroup,Finance,940000
+26,Zoe Scott,zoe.scott@techcorp.com,626-555-0126,TechCorp,Tech,810000
+28,Bella Adams,bella.adams@healthplus.com,626-555-0128,HealthPlus,Healthcare,1420000
+29,Carlos Baker,carlos.baker@legaledge.com,626-555-0129,LegalEdge,Legal,530000
+32,Fiona Mitchell,fiona.mitchell@fingroup.com,626-555-0132,FinGroup,Finance,990000
+33,George Perez,george.perez@healthplus.com,626-555-0133,HealthPlus,Healthcare,660000
+35,Ivan Turner,ivan.turner@marketpro.com,626-555-0135,MarketPro,Marketing,1290000
+37,Kevin Campbell,kevin.campbell@fingroup.com,626-555-0137,FinGroup,Finance,510000
+39,Mike Evans,mike.evans@legaledge.com,626-555-0139,LegalEdge,Legal,920000
+41,Oscar Collins,oscar.collins@techcorp.com,626-555-0141,TechCorp,Tech,1080000
+42,Penny Stewart,penny.stewart@fingroup.com,626-555-0142,FinGroup,Finance,760000
+44,Sara Morris,sara.morris@legaledge.com,626-555-0144,LegalEdge,Legal,1160000
+47,Victor Cook,victor.cook@fingroup.com,626-555-0147,FinGroup,Finance,1010000
+48,Wendy Morgan,wendy.morgan@healthplus.com,626-555-0148,HealthPlus,Healthcare,890000
+50,Yvonne Murphy,yvonne.murphy@marketpro.com,626-555-0150,MarketPro,Marketing,1140000
