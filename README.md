@@ -1,5 +1,4 @@
-# API Response Processor
-Adjustment for Branch A
+# API Response Processor ratata
 
 A Python data pipeline that ingests a JSON dataset, cleans and transforms 
 the records, filters by multiple criteria, and outputs structured CSV.
