@@ -30,6 +30,7 @@ def clean_phones(records):
         record["phone"] = f"{digits[:3]}-{digits[3:6]}-{digits[6:]}"
     return records
 
+# Checks for all records that have False as their value in the "active" column, and removes them from record.
 def remove_inactive(records):
     """Remove records where active is False."""
     return [record for record in records if record["active"] == True]
