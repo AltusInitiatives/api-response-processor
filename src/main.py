@@ -35,6 +35,7 @@ def remove_inactive(records):
     """Remove records where active is False."""
     return [record for record in records if record["active"] == True]
 
+# Checks for all records that have 500000 or more in revenue, and returns them in a list format.
 def filter_revenue(records):
     """Keep only records with revenue above $500,000."""
     return [record for record in records if record["revenue"] > 500000]
