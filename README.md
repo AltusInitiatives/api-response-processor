@@ -27,3 +27,8 @@ uv sync
 uv run python src/main.py
 \```
 Output is written to `data/output.csv`.
+
+## Sample Output
+| company | industry | email | phone |
+|---------|----------|-------|-------|
+| Acme Corp | Technology | contact@acme.com | (555) 123-4567 |
