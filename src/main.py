@@ -9,6 +9,7 @@ def load_data(filepath):
         raw = json.load(inFile)
     return raw["response"]["data"]
 
+# Defines the required fields to extract, then returns each record's required fields using for loop.
 def extract_fields(records):
     """Extract only required fields from each record."""
     fields = ["id", "name", "email", "phone", "company", "industry", "revenue", "active"]
