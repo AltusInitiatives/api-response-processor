@@ -15,6 +15,7 @@ def extract_fields(records):
     fields = ["id", "name", "email", "phone", "company", "industry", "revenue", "active"]
     return [{field: record[field] for field in fields} for record in records]
 
+# Standardizing all emails to lowercase prevents any value errors.
 def clean_emails(records):
     """Standardize all emails to lowercase."""
     for record in records:
